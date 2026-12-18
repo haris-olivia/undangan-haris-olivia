@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Pesan Undangan</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:16px system-ui,sans-serif;background:#f6efe6;color:#3b2a2a;margin:0 auto;padding:20px;max-width:480px}
+h1{font-size:22px;color:#6d1a2c}textarea{width:100%;box-sizing:border-box;height:330px;padding:14px;margin:10px 0;border:1px solid #d9c6b6;border-radius:12px;font:inherit}
+button{padding:12px 18px;border:0;border-radius:30px;background:#4a0f1c;color:#fff;font:inherit;margin:6px 6px 0 0}
+.wa{background:#1a7f4b}small{color:#8a6f68}</style></head><body>
+<h1>Pesan Undangan</h1>
+<small>Satu pesan untuk semua tamu, tanpa nama. Salin lalu tempel ke chat atau broadcast WhatsApp.</small>
+<textarea id="t"></textarea>
+<button onclick="cp()">Salin Pesan</button><button class="wa" onclick="wa()">Kirim via WhatsApp</button>
+<script>
+var LINK="https://haris-olivia.github.io/undangan-haris-olivia/"; // ganti jika alamat berubah
+var T="Kepada Yth.\nBapak/Ibu/Saudara/i\n_di tempat_\n\nDengan penuh hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami.\n\n\u{1F48C} Silakan buka tautan undangan berikut:\n"+LINK+"\n\nMerupakan suatu kebahagiaan bagi kami atas kehadiran dan doa restu yang diberikan.\n\nTerima kasih.\nHormat kami,\n*Haris & Olivia*";
+var t=document.getElementById("t");t.value=T;
+function cp(){t.select();try{document.execCommand("copy");alert("Pesan disalin")}catch(e){}}
+function wa(){window.open("https://wa.me/?text="+encodeURIComponent(t.value),"_blank")}
+</script></body></html>
