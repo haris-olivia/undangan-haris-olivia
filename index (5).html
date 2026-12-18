@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>The Wedding of Haris &amp; Olivia</title>
+<meta name="description" content="Undangan Pernikahan Haris &amp; Olivia · Minggu, 10 Januari 2027">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Wedding of Haris &amp; Olivia">
+<meta property="og:description" content="UNDANGAN PERNIKAHAN">
+<meta property="og:url" content="https://dewanscent-bot.github.io/undangan-haris-olivia/">
+<meta property="og:image" content="https://dewanscent-bot.github.io/undangan-haris-olivia/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe6;--paper:#fbf7f1;--burg:#6d1a2c;--mah:#4a0f1c;--ink:#3b2a2a;--soft:#a98a82;--line:#e3d3c5;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden;height:100%}
+.wrap{max-width:480px;margin:0 auto;background:var(--paper);min-height:100vh;box-shadow:0 0 40px rgba(74,15,28,.08)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--burg)}
+section{padding:64px 28px;text-align:center;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
+h2{font-size:34px;margin-bottom:18px}
+p{font-size:15px}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+/* cover */
+#cover{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;
+background:radial-gradient(ellipse at 50% 120%,rgba(74,15,28,.55),transparent 60%),repeating-linear-gradient(45deg,rgba(120,80,60,.025) 0 2px,transparent 2px 5px),var(--bg);
+transition:transform 1s ease-in-out;padding:env(safe-area-inset-top,0px) 20px env(safe-area-inset-bottom,0px)}
+#cover.up{transform:translateY(-100%)}
+.arch{width:min(86vw,340px);padding:56px 24px 40px;text-align:center;border:1.5px solid var(--burg);border-radius:200px 200px 24px 24px;position:relative;background:rgba(251,247,241,.55)}
+.arch::before{content:"";position:absolute;inset:8px;border:1px solid rgba(109,26,44,.3);border-radius:192px 192px 18px 18px;pointer-events:none}
+.arch .eyebrow{margin-bottom:18px}
+.names{font-family:var(--serif);font-size:54px;line-height:1;color:var(--burg)}
+.names i{display:block;font-size:26px;color:var(--soft);margin:6px 0}
+.to{margin-top:30px;font-size:13px;color:var(--soft)}
+.to b{display:block;font-family:var(--serif);font-size:24px;font-weight:600;color:var(--mah);margin-top:4px}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:26px;border:0;border-radius:40px;padding:14px 28px;background:var(--mah);color:#f6efe6;font:400 14px var(--sans);letter-spacing:.08em;cursor:pointer;text-decoration:none}
+.btn.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(74,15,28,.4)}50%{transform:scale(1.045);box-shadow:0 0 0 12px rgba(74,15,28,0)}}
+.btn.ghost{background:transparent;color:var(--burg);border:1px solid var(--burg);padding:11px 22px;margin-top:18px}
+.btn svg{width:18px;height:18px}
+/* hero */
+.photo{width:min(62vw,240px);aspect-ratio:3/4;margin:0 auto 28px;border-radius:200px 200px 16px 16px;background:linear-gradient(160deg,#d9bfae,var(--burg)) center 25%/cover}
+.hero{background:linear-gradient(180deg,var(--paper),#efe1d3);padding-top:90px}
+.hero .names{font-size:60px}
+/* people */
+.person{margin:28px 0}
+.person h3{font-size:30px}
+.person small{display:block;color:var(--soft);font-size:13px;margin-top:4px}
+.amp{font-family:var(--serif);font-size:40px;color:var(--soft)}
+/* countdown */
+#cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
+#cd div{background:var(--mah);color:#f6efe6;border-radius:14px;padding:16px 4px}
+#cd b{display:block;font-family:var(--serif);font-size:32px;font-weight:400;line-height:1}
+#cd span{font-size:10px;letter-spacing:.15em;text-transform:uppercase;opacity:.75}
+.card{border:1px solid var(--line);border-radius:22px;padding:32px 22px;background:#fff9;margin-top:12px}
+.card h3{font-size:28px;margin-bottom:6px}
+/* gallery */
+.gal{column-count:2;column-gap:8px}
+.gal img{width:100%;height:auto;display:block;margin:0 0 8px;border-radius:16px;background:#e3d3c5;min-height:140px;break-inside:avoid}
+/* gift & rsvp */
+.bank{font-family:var(--serif);font-size:30px;color:var(--mah);letter-spacing:.05em;margin:6px 0}
+input,textarea,select{width:100%;font:300 15px var(--sans);padding:13px 16px;margin-top:10px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--burg);outline-offset:1px}
+.wishes{margin-top:28px;max-height:340px;overflow-y:auto;text-align:left}
+.wish{border-left:2px solid var(--burg);padding:4px 14px;margin-bottom:16px}
+.wish b{font-family:var(--serif);font-size:19px;color:var(--mah)}
+.wish em{font-size:11px;color:var(--soft);font-style:normal;margin-left:6px}
+footer{padding:40px 28px 100px;text-align:center;font-size:13px;color:var(--soft)}
+/* music */
+#mus{position:fixed;right:max(16px,calc(50% - 224px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;width:48px;height:48px;border-radius:50%;border:0;background:var(--mah);color:#f6efe6;display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(74,15,28,.35)}
+#mus.show{display:flex}
+#mus svg{width:20px;height:20px}
+#mus.on svg{animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--mah);color:#fff;padding:10px 20px;border-radius:30px;font-size:13px;opacity:0;transition:.4s;z-index:60;pointer-events:none}
+#toast.show{opacity:1}
+@media(prefers-reduced-motion:reduce){.rv{transition:none}.btn.pulse,#mus.on svg{animation:none}}
+</style>
+</head>
+<body class="lock">
+
+<div id="cover">
+  <div class="arch">
+    <p class="eyebrow">The Wedding of</p>
+    <div class="names">Haris<i>&amp;</i>Olivia</div>
+    <p class="to">Kepada Yth. Bapak/Ibu/Saudara/i<b id="guest">Tamu Undangan</b></p>
+    <button class="btn pulse" id="open">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      Buka Undangan
+    </button>
+  </div>
+</div>
+
+<audio id="aud" loop preload="auto"></audio>
+<button id="mus" aria-label="Putar atau jeda musik">
+  <svg id="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M9 3v11.3A3.5 3.5 0 1 0 11 17.5V7h6V3z"/></svg>
+</button>
+<div id="toast"></div>
+
+<div class="wrap">
+  <section class="hero rv">
+    <div class="photo" id="hp"></div>
+    <p class="eyebrow">Undangan Pernikahan</p>
+    <div class="names">Haris<i>&amp;</i>Olivia</div>
+    <p style="margin-top:22px;letter-spacing:.2em;font-size:13px">MINGGU · 10 · 01 · 2027</p>
+  </section>
+
+  <section>
+    <div class="rv">
+      <p class="eyebrow">Assalamu’alaikum Wr. Wb.</p>
+      <h2>Salam Pembuka</h2>
+      <p>Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada pernikahan kami.</p>
+      <div class="person">
+        <h3>Haris Firdaus</h3>
+        <small>Putra Pertama dari<br>Bapak Asep Nurul Hasanudin &amp; Ibu Nina</small>
+      </div>
+      <div class="amp">&amp;</div>
+      <div class="person">
+        <h3>Olivia Chelse</h3>
+        <small>Putri Keempat dari<br>Bapak Taryana &amp; Ibu Dede Setiasih</small>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rv">
+      <p class="eyebrow">Menuju Hari Bahagia</p>
+      <h2>Hitung Mundur</h2>
+      <div id="cd">
+        <div><b id="d">0</b><span>Hari</span></div><div><b id="h">0</b><span>Jam</span></div>
+        <div><b id="m">0</b><span>Menit</span></div><div><b id="s">0</b><span>Detik</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rv">
+      <p class="eyebrow">Save the Date</p>
+      <h2>Waktu &amp; Lokasi</h2>
+      <div class="card">
+        <h3>Akad Nikah</h3>
+        <p><b style="font-weight:500">Minggu, 10 Januari 2027</b><br>Pukul 07.00 WIB s.d. selesai</p>
+        <p style="margin-top:12px">Kp Pasar RT/RW 03/02, Desa Mekarmukti,<br>Kecamatan Cililin, Bandung Barat</p>
+        <a class="btn ghost" href="https://maps.app.goo.gl/4PbEN4v5mBZfLB586" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          Buka Google Maps
+        </a>
+      </div>
+      <div class="card">
+        <h3>Resepsi</h3>
+        <p><b style="font-weight:500">Minggu, 10 Januari 2027</b><br>Pukul 10.00 WIB s.d. selesai</p>
+        <p style="margin-top:12px">Kp Pasar RT/RW 03/02, Desa Mekarmukti,<br>Kecamatan Cililin, Bandung Barat</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rv">
+      <p class="eyebrow">Momen Kami</p>
+      <h2>Galeri</h2>
+      <div class="gal"><img loading="lazy" alt="Foto Haris &amp; Olivia" src="https://lh3.googleusercontent.com/d/1GDjyfWLvKJshAxucgncQj48evsGkCy1e=w900"><img loading="lazy" alt="Foto Haris &amp; Olivia" src="https://lh3.googleusercontent.com/d/16CJMz3JjoKEXAtrIA1smx-wCEYWwB8dx=w900"><img loading="lazy" alt="Foto Haris &amp; Olivia" src="https://lh3.googleusercontent.com/d/1pDnnebGgD41p36oEz-ezQDcVJlsXnhNa=w900"><img loading="lazy" alt="Foto Haris &amp; Olivia" src="https://lh3.googleusercontent.com/d/1TTLjbt4CneYiWFktkEqlaRpsiw5RG1-A=w900"><img loading="lazy" alt="Foto Haris &amp; Olivia" src="https://lh3.googleusercontent.com/d/10tfvM51UYsK4CGXEr-XS6f1IlaIfLXs9=w900"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rv">
+      <p class="eyebrow">Kirim Doa</p>
+      <h2>Ucapan &amp; RSVP</h2>
+      <div style="text-align:left">
+        <input id="nm" placeholder="Nama Anda" maxlength="60">
+        <select id="st"><option value="Hadir">Hadir</option><option value="Tidak Hadir">Tidak Hadir</option><option value="Masih Ragu">Masih Ragu</option></select>
+        <textarea id="ms" rows="4" placeholder="Tulis ucapan &amp; doa" maxlength="300"></textarea>
+      </div>
+      <button class="btn" id="send">Kirim Ucapan</button>
+      <div class="wishes" id="wishes"></div>
+    </div>
+  </section>
+
+  <footer>Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.<br><br><span style="font-family:var(--serif);font-size:22px;color:var(--burg)">Haris &amp; Olivia</span></footer>
+</div>
+
+<script>
+// ===== KONFIGURASI =====
+var CFG={
+  eventDate:"2027-01-10T07:00:00+07:00",
+  waNumber:"6282128111934",  // nomor WA tujuan RSVP (format 62...)
+  musicId:"1FWeXik5PMEfrTt3coNjvCdLX5WHyQq8C"
+};
+var $=function(i){return document.getElementById(i)};
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("show");setTimeout(function(){e.classList.remove("show")},2000)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+// nama tamu dari ?to=
+
+$("hp").style.backgroundImage='url("https://lh3.googleusercontent.com/d/1nTbRksRZvE0Wd4AtXYq64iYYEfEMlX0L")';
+try{var g=new URLSearchParams(location.search).get("to");if(g){$("guest").textContent=g;$("nm").value=g}}catch(e){}
+// music
+var aud=$("aud"),mus=$("mus");
+var srcs=["musik.mp3",
+ "https://drive.usercontent.google.com/download?id="+CFG.musicId+"&export=download&confirm=t",
+ "https://docs.google.com/uc?export=download&id="+CFG.musicId,
+ "https://drive.google.com/uc?export=download&id="+CFG.musicId],si=0,want=false;
+aud.src=srcs[0];
+aud.addEventListener("error",function(){si++;
+  if(si<srcs.length){aud.src=srcs[si];aud.load();if(want)aud.play().catch(function(){})}
+  else{setOn(false);if(want)toast("Musik tidak dapat dimuat")}});
+function startMusic(){want=true;aud.play().then(function(){setOn(true)}).catch(function(){})}
+function setOn(on){mus.classList.toggle("on",on)}
+mus.onclick=function(){if(aud.paused){startMusic()}else{want=false;aud.pause();setOn(false)}};
+
+// open
+$("open").onclick=function(){
+  $("cover").classList.add("up");document.body.classList.remove("lock");
+  mus.classList.add("show");scrollTo(0,0);
+  startMusic();
+  setTimeout(function(){$("cover").style.visibility="hidden"},1050);
+  io.takeRecords();document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+};
+
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+
+// countdown
+var T=new Date(CFG.eventDate).getTime();
+function tick(){var x=Math.max(0,T-Date.now());
+  $("d").textContent=Math.floor(x/864e5);$("h").textContent=Math.floor(x%864e5/36e5);
+  $("m").textContent=Math.floor(x%36e5/6e4);$("s").textContent=Math.floor(x%6e4/1e3)}
+tick();setInterval(tick,1000);
+
+// copy
+document.querySelectorAll("[data-copy]").forEach(function(b){b.onclick=function(){
+  var t=$(b.dataset.copy).textContent;
+  function fb(){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Nomor rekening disalin")}catch(e){toast("Salin manual: "+t)}a.remove()}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast("Nomor rekening disalin")},fb)}else fb()}});
+
+// ucapan: tersimpan di browser + dikirim lewat WhatsApp
+var list=[];
+try{list=JSON.parse(localStorage.getItem("wishes")||"[]")}catch(e){}
+function render(){$("wishes").innerHTML=list.map(function(w){
+  return '<div class="wish"><b>'+esc(w.nama)+'</b><em>'+esc(w.status)+'</em><p>'+esc(w.ucapan)+'</p></div>'}).join("")}
+$("send").textContent="Kirim via WhatsApp";
+$("send").onclick=function(){
+  var w={nama:$("nm").value.trim(),status:$("st").value,ucapan:$("ms").value.trim()};
+  if(!w.nama||!w.ucapan){toast("Mohon isi nama dan ucapan");return}
+  list.unshift(w);render();
+  try{localStorage.setItem("wishes",JSON.stringify(list.slice(0,50)))}catch(e){}
+  var t="Halo, saya "+w.nama+".\nKonfirmasi kehadiran: "+w.status+"\nUcapan: "+w.ucapan;
+  window.open("https://wa.me/"+CFG.waNumber+"?text="+encodeURIComponent(t),"_blank");
+  $("ms").value="";
+};
+render();
+</script>
+</body>
+</html>
